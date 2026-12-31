@@ -1,0 +1,246 @@
+TABLE 1. Data and samples
+Korea libraries 2016-2019
+  units and unit-years observed: 1293 4198
+  median holdings: 75943.5
+  median turnover: 1.0
+  units and unit-years analyzed: 911 1639
+  unit-years excluded for large changes (%): 6.2
+  categories shrinking in a year (%): 20.8
+  turnover by category: {'arts': 0.92, 'general': 0.99, 'history': 1.19, 'language': 1.43, 'literature': 1.34, 'philosophy': 0.98, 'pure_sciences': 1.6, 'religion': 0.73, 'social_sciences': 0.94, 'technology': 1.02}
+Korea libraries 2020-2025
+  units and unit-years observed: 1349 7354
+  median holdings: 74926.0
+  median turnover: 0.9
+  units and unit-years analyzed: 1242 4298
+  unit-years excluded for large changes (%): 7.7
+  categories shrinking in a year (%): 32.7
+  turnover by category: {'arts': 0.67, 'general': 0.79, 'history': 0.94, 'language': 1.22, 'literature': 1.3, 'philosophy': 0.81, 'pure_sciences': 1.51, 'religion': 0.7, 'social_sciences': 0.83, 'technology': 0.8}
+Korea municipalities
+  units and unit-years observed: 229 1371
+  median holdings: 387689.0
+  median turnover: 0.71
+  units and unit-years analyzed: 229 878
+  unit-years excluded for large changes (%): 3.8
+  categories shrinking in a year (%): 43.2
+  turnover by category: {'arts': 0.61, 'general': 0.75, 'history': 0.89, 'language': 1.15, 'literature': 1.23, 'philosophy': 0.78, 'pure_sciences': 1.43, 'religion': 0.66, 'social_sciences': 0.79, 'technology': 0.75}
+Finland
+  units and unit-years observed: 276 2715
+  median holdings: 58022.0
+  median turnover: 1.33
+  units and unit-years analyzed: 273 2137
+  unit-years excluded for large changes (%): 1.0
+  categories shrinking in a year (%): 52.6
+  turnover by category: {'adult_fiction': 2.23, 'adult_nonfiction': 1.66, 'child_fiction': 3.52, 'child_nonfiction': 2.88}
+Norway
+  units and unit-years observed: 352 3375
+  median holdings: 25721.0
+  median turnover: 0.51
+  units and unit-years analyzed: 346 2469
+  unit-years excluded for large changes (%): 4.6
+  categories shrinking in a year (%): 46.4
+  turnover by category: {'adult_fiction': 0.71, 'adult_nonfiction': 0.47, 'child_fiction': 1.32, 'child_nonfiction': 0.85}
+
+TABLE 3. Holdings growth for a doubling of turnover
+Korea libraries 2016-2019
+  overall                              turnover_1 0.54 (0.29, 0.80)
+  through net growth                   turnover_1 0.33 (0.15, 0.52)
+  through net reduction                turnover_1 0.21 (0.07, 0.35)
+  90th/10th percentile of turnover: 1.78 times, growth difference 0.4
+  average growth (%): highest turnover 4.5, lowest 3.0
+Korea libraries 2020-2025
+  overall                              turnover_1 0.85 (0.69, 1.00)
+  through net growth                   turnover_1 0.38 (0.27, 0.49)
+  through net reduction                turnover_1 0.47 (0.36, 0.57)
+  90th/10th percentile of turnover: 1.78 times, growth difference 0.7
+  average growth (%): highest turnover 2.1, lowest 0.5
+Korea municipalities
+  overall                              turnover_1 0.75 (0.29, 1.21)
+  through net growth                   turnover_1 0.40 (0.12, 0.68)
+  through net reduction                turnover_1 0.35 (-0.06, 0.76)
+  90th/10th percentile of turnover: 1.50 times, growth difference 0.4
+  average growth (%): highest turnover 0.2, lowest -1.4
+Finland
+  overall                              turnover_1 1.57 (1.07, 2.06)
+  through net growth                   turnover_1 0.55 (0.31, 0.79)
+  through net reduction                turnover_1 1.01 (0.63, 1.40)
+  90th/10th percentile of turnover: 1.61 times, growth difference 1.1
+  average growth (%): highest turnover 0.1, lowest -3.0
+Norway
+  overall                              turnover_1 1.07 (0.71, 1.43)
+  through net growth                   turnover_1 0.43 (0.20, 0.66)
+  through net reduction                turnover_1 0.64 (0.39, 0.88)
+  90th/10th percentile of turnover: 2.03 times, growth difference 1.1
+  average growth (%): highest turnover 0.1, lowest -2.2
+Differences between datasets (p values)
+  Finland and Korea libraries 2020-2025: p = 0.006
+  Finland and Korea municipalities: p = 0.018
+  Norway and Korea municipalities: p = 0.290
+  Finland and Norway: p = 0.112
+  Korea libraries 2016-2019 and Korea libraries 2020-2025: p = 0.046
+
+TABLE 4. Robustness
+Korea libraries 2016-2019
+  two-year average turnover            turnover_mean 0.58 (0.22, 0.94)
+  own previous growth controlled       turnover_1 0.85 (0.56, 1.15) | past_growth -4.92 (-6.62, -3.22)
+  limit on change 0.2                  turnover_1 0.50 (0.33, 0.67)
+  limit on change 1.0                  turnover_1 0.85 (0.44, 1.26)
+  without pandemic years               turnover_1 0.54 (0.29, 0.80)
+  without literature or fiction        turnover_1 0.51 (0.24, 0.78)
+  units observed in every year         turnover_1 0.54 (0.27, 0.80)
+  four groups                          turnover_1 1.09 (0.53, 1.65)
+  same checks, loans and holdings separately
+  own previous growth controlled       loans_1 0.71 (0.43, 0.98) | holdings_1 -2.18 (-2.59, -1.77) | past_growth -6.11 (-7.84, -4.38)
+  limit on change 0.2                  loans_1 0.41 (0.25, 0.57) | holdings_1 -1.09 (-1.34, -0.83)
+  limit on change 1.0                  loans_1 0.64 (0.28, 1.01) | holdings_1 -1.93 (-2.57, -1.29)
+  without pandemic years               loans_1 0.39 (0.15, 0.64) | holdings_1 -1.38 (-1.73, -1.03)
+  without literature or fiction        loans_1 0.36 (0.09, 0.63) | holdings_1 -1.37 (-1.75, -0.99)
+  units observed in every year         loans_1 0.40 (0.14, 0.65) | holdings_1 -1.32 (-1.69, -0.95)
+Korea libraries 2020-2025
+  two-year average turnover            turnover_mean 0.91 (0.72, 1.10)
+  own previous growth controlled       turnover_1 1.17 (0.99, 1.35) | past_growth -3.58 (-4.51, -2.64)
+  limit on change 0.2                  turnover_1 0.61 (0.50, 0.71)
+  limit on change 1.0                  turnover_1 1.02 (0.78, 1.27)
+  without pandemic years               turnover_1 0.93 (0.70, 1.16)
+  without literature or fiction        turnover_1 0.83 (0.66, 1.00)
+  units observed in every year         turnover_1 0.79 (0.63, 0.95)
+  four groups                          turnover_1 1.05 (0.81, 1.29)
+  same checks, loans and holdings separately
+  own previous growth controlled       loans_1 0.96 (0.79, 1.13) | holdings_1 -2.13 (-2.37, -1.89) | past_growth -4.40 (-5.34, -3.45)
+  limit on change 0.2                  loans_1 0.48 (0.36, 0.59) | holdings_1 -1.01 (-1.17, -0.86)
+  limit on change 1.0                  loans_1 0.72 (0.49, 0.96) | holdings_1 -1.96 (-2.29, -1.64)
+  without pandemic years               loans_1 0.72 (0.49, 0.96) | holdings_1 -1.56 (-1.84, -1.27)
+  without literature or fiction        loans_1 0.63 (0.46, 0.79) | holdings_1 -1.48 (-1.70, -1.26)
+  units observed in every year         loans_1 0.62 (0.46, 0.77) | holdings_1 -1.36 (-1.57, -1.16)
+Korea municipalities
+  two-year average turnover            turnover_mean 0.64 (0.05, 1.22)
+  own previous growth controlled       turnover_1 1.84 (1.33, 2.34) | past_growth -8.07 (-11.89, -4.25)
+  limit on change 0.2                  turnover_1 0.66 (0.33, 1.00)
+  limit on change 1.0                  turnover_1 0.94 (0.46, 1.42)
+  without pandemic years               turnover_1 0.40 (-0.25, 1.04)
+  without literature or fiction        turnover_1 0.70 (0.20, 1.20)
+  units observed in every year         turnover_1 0.79 (0.32, 1.27)
+  four groups                          turnover_1 0.99 (0.20, 1.79)
+  same checks, loans and holdings separately
+  own previous growth controlled       loans_1 1.38 (0.86, 1.90) | holdings_1 -3.76 (-4.71, -2.81) | past_growth -9.48 (-13.20, -5.76)
+  limit on change 0.2                  loans_1 0.49 (0.11, 0.87) | holdings_1 -1.08 (-1.52, -0.64)
+  limit on change 1.0                  loans_1 0.73 (0.22, 1.23) | holdings_1 -1.51 (-2.25, -0.78)
+  without pandemic years               loans_1 0.12 (-0.61, 0.85) | holdings_1 -1.10 (-1.94, -0.25)
+  without literature or fiction        loans_1 0.54 (0.04, 1.05) | holdings_1 -1.18 (-1.91, -0.45)
+  units observed in every year         loans_1 0.60 (0.11, 1.09) | holdings_1 -1.35 (-2.02, -0.68)
+Finland
+  two-year average turnover            turnover_mean 1.42 (0.90, 1.95)
+  own previous growth controlled       turnover_1 2.07 (1.51, 2.63) | past_growth -10.21 (-13.85, -6.57)
+  limit on change 0.2                  turnover_1 1.04 (0.64, 1.43)
+  limit on change 1.0                  turnover_1 1.66 (1.15, 2.18)
+  without pandemic years               turnover_1 1.43 (0.80, 2.07)
+  without literature or fiction        turnover_1 1.45 (0.72, 2.18)
+  units observed in every year         turnover_1 1.54 (1.05, 2.03)
+  same checks, loans and holdings separately
+  own previous growth controlled       loans_1 1.96 (1.42, 2.51) | holdings_1 -2.74 (-3.75, -1.73) | past_growth -10.48 (-14.29, -6.68)
+  limit on change 0.2                  loans_1 0.98 (0.59, 1.36) | holdings_1 -1.42 (-2.14, -0.71)
+  limit on change 1.0                  loans_1 1.56 (1.05, 2.07) | holdings_1 -2.22 (-3.06, -1.37)
+  without pandemic years               loans_1 1.30 (0.68, 1.92) | holdings_1 -2.13 (-3.23, -1.04)
+  without literature or fiction        loans_1 1.49 (0.79, 2.19) | holdings_1 -1.31 (-2.36, -0.27)
+  units observed in every year         loans_1 1.48 (1.00, 1.96) | holdings_1 -1.85 (-2.67, -1.04)
+Norway
+  two-year average turnover            turnover_mean 0.89 (0.49, 1.30)
+  own previous growth controlled       turnover_1 1.31 (0.92, 1.71) | past_growth -3.82 (-5.84, -1.79)
+  limit on change 0.2                  turnover_1 0.78 (0.55, 1.02)
+  limit on change 1.0                  turnover_1 1.47 (1.04, 1.90)
+  without pandemic years               turnover_1 0.99 (0.49, 1.50)
+  without literature or fiction        turnover_1 0.41 (-0.07, 0.90)
+  units observed in every year         turnover_1 0.93 (0.55, 1.31)
+  same checks, loans and holdings separately
+  own previous growth controlled       loans_1 1.31 (0.91, 1.71) | holdings_1 -3.39 (-4.14, -2.64) | past_growth -5.16 (-7.35, -2.97)
+  limit on change 0.2                  loans_1 0.74 (0.50, 0.98) | holdings_1 -1.70 (-2.15, -1.25)
+  limit on change 1.0                  loans_1 1.39 (0.96, 1.82) | holdings_1 -3.16 (-3.93, -2.39)
+  without pandemic years               loans_1 0.94 (0.41, 1.46) | holdings_1 -2.25 (-3.14, -1.37)
+  without literature or fiction        loans_1 0.41 (-0.07, 0.90) | holdings_1 -1.50 (-2.28, -0.73)
+  units observed in every year         loans_1 0.84 (0.47, 1.22) | holdings_1 -2.56 (-3.28, -1.84)
+
+SINGLE UNITS AND SHUFFLED TURNOVER
+Korea libraries 2016-2019: positive in 62% of units (50% if shuffled), leaving out one unit 0.51 to 0.59, average shuffled estimate -0.03
+Korea libraries 2020-2025: positive in 64% of units (50% if shuffled), leaving out one unit 0.83 to 0.87, average shuffled estimate 0.01
+Korea municipalities: positive in 68% of units (49% if shuffled), leaving out one unit 0.69 to 0.84, average shuffled estimate -0.06
+Finland: positive in 67% of units (50% if shuffled), leaving out one unit 1.51 to 1.64, average shuffled estimate 0.01
+Norway: positive in 68% of units (50% if shuffled), leaving out one unit 1.02 to 1.14, average shuffled estimate -0.02
+
+TABLE 5. Alternative comparisons
+Korea libraries 2016-2019
+  A. main result                       turnover_1 0.54 (0.29, 0.80)
+  B. without category-year effects     turnover_1 0.72 (0.51, 0.94)
+  C. loans and holdings separately     loans_1 0.39 (0.15, 0.64) | holdings_1 -1.38 (-1.73, -1.03)
+  D. established use, recent change    turnover_2 0.68 (0.23, 1.13) | loan_change -0.01 (-0.72, 0.70)
+  D. without limit on loan change      turnover_2 0.57 (0.21, 0.93) | loan_change 0.35 (0.02, 0.67)
+Korea libraries 2020-2025
+  A. main result                       turnover_1 0.85 (0.69, 1.00)
+  B. without category-year effects     turnover_1 0.80 (0.69, 0.92)
+  C. loans and holdings separately     loans_1 0.65 (0.49, 0.80) | holdings_1 -1.46 (-1.67, -1.26)
+  D. established use, recent change    turnover_2 0.90 (0.67, 1.12) | loan_change 0.76 (0.38, 1.14)
+  D. without limit on loan change      turnover_2 0.85 (0.66, 1.03) | loan_change 0.66 (0.40, 0.92)
+Korea municipalities
+  A. main result                       turnover_1 0.75 (0.29, 1.21)
+  B. without category-year effects     turnover_1 0.88 (0.62, 1.13)
+  C. loans and holdings separately     loans_1 0.56 (0.08, 1.04) | holdings_1 -1.28 (-1.93, -0.63)
+  D. established use, recent change    turnover_2 0.38 (-0.23, 0.99) | loan_change 0.14 (-1.08, 1.36)
+  D. without limit on loan change      turnover_2 0.42 (-0.12, 0.96) | loan_change 0.28 (-0.57, 1.14)
+Finland
+  A. main result                       turnover_1 1.57 (1.07, 2.06)
+  B. without category-year effects     turnover_1 2.35 (2.11, 2.59)
+  C. loans and holdings separately     loans_1 1.50 (1.02, 1.98) | holdings_1 -1.91 (-2.73, -1.09)
+  D. established use, recent change    turnover_2 1.33 (0.84, 1.82) | loan_change 1.51 (0.24, 2.77)
+  D. without limit on loan change      turnover_2 1.36 (0.87, 1.86) | loan_change 0.73 (-0.47, 1.93)
+Norway
+  A. main result                       turnover_1 1.07 (0.71, 1.43)
+  B. without category-year effects     turnover_1 1.19 (0.97, 1.41)
+  C. loans and holdings separately     loans_1 1.00 (0.63, 1.37) | holdings_1 -2.61 (-3.29, -1.93)
+  D. established use, recent change    turnover_2 0.77 (0.36, 1.18) | loan_change 1.22 (0.15, 2.30)
+  D. without limit on loan change      turnover_2 0.75 (0.36, 1.14) | loan_change 0.79 (0.01, 1.56)
+Correlation of adjusted turnover between years
+  Korea libraries 2016-2019, gap of 1 year(s): 0.63
+  Korea libraries 2016-2019, gap of 3 year(s): 0.48
+  Korea libraries 2020-2025, gap of 1 year(s): 0.66
+  Korea libraries 2020-2025, gap of 5 year(s): 0.38
+  Korea municipalities, gap of 1 year(s): 0.63
+  Korea municipalities, gap of 5 year(s): 0.39
+  Finland, gap of 1 year(s): 0.87
+  Finland, gap of 9 year(s): 0.53
+  Norway, gap of 1 year(s): 0.74
+  Norway, gap of 9 year(s): 0.31
+
+TABLE 6. Dissimilarity between holdings and loans
+Korea libraries 2016-2019 units: 813
+  first year 10.2, last year 9.9
+  observed change:          -0.32 (-0.67, 0.03)
+  if only holdings changed: -0.21 (-0.43, 0.00)
+  if only loans changed:    0.47 (0.15, 0.79)
+  without large changes:    -0.29 (-0.63, 0.04)
+  size of the shift: holdings 2.89, loans 6.77
+Korea libraries 2020-2025 units: 1076
+  first year 11.3, last year 11.5
+  observed change:          0.17 (-0.14, 0.48)
+  if only holdings changed: -0.97 (-1.15, -0.79)
+  if only loans changed:    1.81 (1.53, 2.10)
+  without large changes:    0.50 (0.21, 0.79)
+  size of the shift: holdings 3.77, loans 7.48
+Korea municipalities units: 228
+  first year 10.5, last year 11.0
+  observed change:          0.44 (-0.13, 1.00)
+  if only holdings changed: -1.27 (-1.75, -0.78)
+  if only loans changed:    2.06 (1.68, 2.45)
+  without large changes:    0.84 (0.46, 1.23)
+  size of the shift: holdings 3.16, loans 5.77
+Finland units: 268
+  first year 16.2, last year 16.7
+  observed change:          0.43 (-0.17, 1.03)
+  if only holdings changed: -4.12 (-4.59, -3.66)
+  if only loans changed:    5.26 (4.74, 5.78)
+  without large changes:    0.72 (0.11, 1.32)
+  size of the shift: holdings 6.16, loans 7.32
+Norway units: 286
+  first year 18.4, last year 20.4
+  observed change:          2.06 (0.96, 3.16)
+  if only holdings changed: -1.86 (-2.56, -1.16)
+  if only loans changed:    4.55 (3.68, 5.42)
+  without large changes:    1.10 (0.14, 2.07)
+  size of the shift: holdings 7.17, loans 11.29

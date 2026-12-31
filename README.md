@@ -1,0 +1,31 @@
+# Collection turnover and holdings growth in public libraries
+
+Processed data and code for "Do public library collections shift toward categories with higher turnover? Evidence from Korea, Finland, and Norway".
+
+## How to run
+
+```
+pip install -r requirements.txt
+python analysis.py > results.txt
+```
+
+This takes less than a minute.
+
+## Files
+
+| File | Content |
+|---|---|
+| `data/library_data.csv` | Processed data: one row per unit, year, and book category, with holdings and loans |
+| `analysis.py` | Tables 1 and 3 to 6, other numbers in the text, and Figure 1 |
+| `results.txt` | Output of `analysis.py`, under the table numbers used in the article |
+| `Figure_1.pdf`, `Figure_1.png` | Figure 1 |
+| `prepare_data.py` | Shows how the processed data were made. It needs the original files, which are not shared here |
+| `data/norway_code_changes.txt` | Norwegian municipality code changes, typed from the official list |
+
+## Where to get the original data
+
+- Korea: [National Library Statistics System](https://www.mcst.go.kr/libsta/), annual public library survey, 2016 to 2025. The ten yearly files were put in one workbook, `korea_survey.xlsx`.
+- Finland: [Finnish public libraries statistics](https://kirjastotilastot.fi) (CC BY 4.0), collections and loans of adult and children's fiction and nonfiction by municipality, 2016 to 2025.
+- Norway: [Statistics Norway, table 11760](https://www.ssb.no/en/statbank1/table/11760/) (CC BY 4.0), stock and loans by municipality, including earlier municipality codes. Code changes: [classification 131](https://data.ssb.no/api/klass/v1/classifications/131/changes?from=2016-01-01&to=2025-12-31).
+
+Changes made: Korean domestic and foreign books, and loans by age group, were added together. Norwegian municipalities were joined into areas that stay the same over time. Units with missing categories were left out. Please follow the terms of the original providers when reusing the data.
