@@ -67,7 +67,7 @@ early = drop_repeated(early)
 
 # 2020 to 2025: libraries are linked by their code
 late = korea[(korea.year >= 2020) & korea.code.notna()].copy()
-late["unit"] = late["code"].astype(str)
+late["unit"] = late["code"].astype(int).astype(str)
 late["dataset"] = "Korea libraries 2020-2025"
 late = drop_repeated(late)
 
@@ -184,7 +184,6 @@ complete &= no_missing.groupby([data.dataset, data.unit, data.year]).transform("
 enough = (unit_year.loans.transform("sum") >= 1000) | (data.dataset == "Korea municipalities")
 data = data[complete & enough]
 
-data = data.astype({"holdings": int, "loans": int})
 data = data.sort_values(["dataset", "unit", "year", "category"])
-data.to_csv("data/library_data.csv", index=False)
+data.to_csv("data/library_data.csv", index=False, float_format="%.10g")
 print(data.groupby("dataset").unit.nunique())
