@@ -16,11 +16,20 @@ This takes less than a minute.
 | File | Content |
 |---|---|
 | `data/library_data.csv` | Processed data: one row per unit, year, and book category, with holdings and loans |
-| `analysis.py` | Tables 1 and 3 to 6, other numbers in the text, and Figure 1 |
+| `analysis.py` | Tables 1 and 3 to 6, most other results in the text, and Figure 1 |
 | `results.txt` | Output of `analysis.py`, under the table numbers used in the article |
 | `Figure_1.pdf`, `Figure_1.png` | Figure 1 |
 | `prepare_data.py` | Shows how the processed data were made. It needs the original files, which are not shared here |
 | `data/norway_code_changes.txt` | Norwegian municipality code changes, typed from the official list |
+
+## Columns in library_data.csv
+
+- `dataset`: Korea libraries 2016-2019, Korea libraries 2020-2025, Korea municipalities, Finland, or Norway
+- `unit`: library or municipality. Korean libraries have province and name (2016 to 2019) or the survey's library code (2020 to 2025). Finland has the statistics database's own number. Norway has a municipality code that stands for an area kept the same over time.
+- `year`, `category`: year and book category
+- `holdings`, `loans`: printed books at year end and loans during the year
+
+Values are as reported by the libraries. A few look unusual, for example a very low holdings count in a single year. The analysis leaves out a unit in a year when the holdings of any category changed by more than 0.5 on the log scale.
 
 ## Where to get the original data
 
